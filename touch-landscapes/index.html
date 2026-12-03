@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Touch Landscapes by Jeffrey Wang: GelSight tactile imaging, wrinkle alignment, and skin explored as landscape.">
+<title>Touch Landscapes — Jeffrey Wang</title>
+<link rel="canonical" href="https://jeffreyyijiwang.dev/touch-landscapes/">
+<meta property="og:title" content="Touch Landscapes — Jeffrey Wang">
+<meta property="og:description" content="Seeing with touch. Explore the GelSight process, cell overlap, a walkable hand landscape, and a wrinkle atlas.">
+<meta property="og:image" content="https://touch-landscapes-atlas.jeffrey-yiji-wang.chatgpt.site/evidence/model-views.png">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<style>
+body{margin:0}main.touch-project{max-width:1120px;margin:auto;padding:clamp(24px,6vw,80px) 24px}
+.touch-project h1{font-family:Georgia,serif;font-size:clamp(2.8rem,8vw,6rem);line-height:1.05;margin:48px 0 24px}
+.touch-project .intro{max-width:760px;font-size:1.25rem;line-height:1.7}
+.touch-project .preview{display:block;width:100%;height:auto;margin:36px 0;border-radius:8px}
+.touch-project .experiences{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:36px 0}
+.touch-project .experience{display:block;padding:24px;border:1px solid var(--color-border,#aaa);border-radius:8px;text-decoration:none;color:inherit}
+.touch-project .experience:hover,.touch-project .experience:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.touch-project .experience h2{font:700 1.5rem Georgia,serif;margin:0 0 12px}
+.touch-project .experience p{line-height:1.6;margin:0}
+.touch-project .note{font-size:1rem;line-height:1.7;max-width:800px}
+@media(max-width:620px){.touch-project .experiences{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="touch-project">
+<nav aria-label="Portfolio"><a href="../#projects">Jeffrey Wang / Projects</a></nav>
+<h1>Touch Landscapes</h1>
+<p class="intro">Hands are how we meet the world. What happens when a machine learns to see through touch? This project turns the small folds of skin into images, connected surfaces, and landscapes we can explore.</p>
+<img class="preview" src="https://touch-landscapes-atlas.jeffrey-yiji-wang.chatgpt.site/evidence/model-views.png" alt="Multiple views of the scanned hand model and its surface heights">
+<div class="experiences">
+<a class="experience" href="https://touch-landscapes-atlas.jeffrey-yiji-wang.chatgpt.site/process.html"><h2>The process</h2><p>Follow GelSight capture, pressure measurement, relative surface reconstruction, and wrinkle detection through diagrams and real images.</p></a>
+<a class="experience" href="https://touch-landscapes-atlas.jeffrey-yiji-wang.chatgpt.site/inspector/index.html"><h2>Cell overlap inspector</h2><p>Compare neighboring captures and replay their translations and rotations over 1.5 seconds. Inspect matching evidence and alignment candidates.</p></a>
+<a class="experience" href="https://touch-landscapes-atlas.jeffrey-yiji-wang.chatgpt.site/landscape/index.html"><h2>Walk on the hand</h2><p>Explore skin as a large landscape. Orbit, walk, jump, change the lighting, or upload your own mesh.</p></a>
+<a class="experience" href="https://touch-landscapes-atlas.jeffrey-yiji-wang.chatgpt.site/atlas.html"><h2>Wrinkle atlas</h2><p>Upload and label captures, compare texture patterns, and arrange images with t-SNE and grid layouts.</p></a>
+</div>
+<p class="note">The process, inspector, and landscape are public. Saving and retrieving an atlas collection requires ChatGPT sign-in; collections are kept per account. Texture similarity is based on image gradients, and the landscape lighting is an artistic approximation of light passing through skin.</p>
+<p><a href="https://github.com/JeffreyYijiWang/real_time_bantum_gel_sight">Project source on GitHub</a></p>
+</main>
+</body>
+</html>
